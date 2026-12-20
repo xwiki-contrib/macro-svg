@@ -64,7 +64,7 @@
        <plugin>
          <groupId>org.apache.maven.plugins</groupId>
          <artifactId>maven-site-plugin</artifactId>
-         <version>3.0</version>
+         <version>3.22.0</version>
          <!-- Deactivate site plugin, we don't need it and apparently it has created issues to other people so 
               I'll just try to avoid that -->
          <configuration>
